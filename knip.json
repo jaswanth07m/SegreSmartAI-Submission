@@ -1,0 +1,6 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": ["src/main.jsx", "vite.config.js", "eslint.config.js"],
+  "project": ["src/**/*.{js,jsx}", "*.js"],
+  "ignore": ["dist/**", "coverage/**", ".specify/**"]
+}

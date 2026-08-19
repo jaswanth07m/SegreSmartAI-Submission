@@ -1,0 +1,8 @@
+title = "SegreSmart AI Gitleaks Configuration"
+
+[allowlist]
+description = "Allow documentation placeholders only."
+regexes = [
+  '''replace-with-your-gemini-api-key''',
+  '''YOUR_GEMINI_API_KEY_HERE''',
+]
