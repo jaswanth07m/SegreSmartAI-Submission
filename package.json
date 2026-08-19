@@ -44,7 +44,7 @@
     "husky": "^9.1.7",
     "jsdom": "^27.0.0",
     "knip": "^6.15.0",
-    "oxlint": "^1.68.0",
+    "oxlint": "^1.78.0",
     "postcss": "^8.5.15",
     "prettier": "^3.8.3",
     "tailwindcss": "^4.3.0",
